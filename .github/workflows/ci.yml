@@ -1,0 +1,30 @@
+name: Verify Homebrew Formulae
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout tap
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Syntax-check Ruby formulae and verify tarball SHA-256 checksums
+        run: |
+          for f in Formula/*.rb; do
+            ruby -c "$f"
+            url=$(grep -E '^\s*url "' "$f" | sed -E 's/.*"([^"]+)".*/\1/')
+            expected=$(grep -E '^\s*sha256 "' "$f" | sed -E 's/.*"([^"]+)".*/\1/')
+            actual=$(curl -fsSL "$url" | sha256sum | awk '{print $1}')
+            if [ "$expected" != "$actual" ]; then
+              echo "SHA256 mismatch for $f: expected=$expected actual=$actual"
+              exit 1
+            fi
+            echo "VERIFIED $f ($actual)"
+          done
