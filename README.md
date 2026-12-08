@@ -1,4 +1,4 @@
-# Oriancy Homebrew Tap (`sebastienborne42/homebrew-tap`)
+# Oriancy Homebrew Tap (`oriancy/homebrew-tap`)
 
 Official Homebrew tap for the **Oriancy DevSecOps Quartet** — 100% local, zero-telemetry, 0-upload security & compliance CLIs for macOS and Linux.
 
@@ -6,30 +6,30 @@ Official Homebrew tap for the **Oriancy DevSecOps Quartet** — 100% local, zero
 
 ```bash
 # Add the Oriancy tap once
-brew tap sebastienborne42/tap
+brew tap oriancy/tap
 
 # Install any tool individually
-brew install sebastienborne42/tap/stackguard
-brew install sebastienborne42/tap/complyproof
-brew install sebastienborne42/tap/runnerproof
-brew install sebastienborne42/tap/leastproof
+brew install oriancy/tap/stackguard
+brew install oriancy/tap/complyproof
+brew install oriancy/tap/runnerproof
+brew install oriancy/tap/leastproof
 ```
 
 Or install all four tools in one command:
 
 ```bash
 brew install \
-  sebastienborne42/tap/stackguard \
-  sebastienborne42/tap/complyproof \
-  sebastienborne42/tap/runnerproof \
-  sebastienborne42/tap/leastproof
+  oriancy/tap/stackguard \
+  oriancy/tap/complyproof \
+  oriancy/tap/runnerproof \
+  oriancy/tap/leastproof
 ```
 
 ## Available Formulae
 
 | Formula | Version | What It Audits (100% Local · 0-Upload) | Homepage |
 |---|---|---|---|
-| `stackguard` | `0.2.1` | MCP configs (`mcp.json`), n8n workflows, Docker Compose, Caddy & Traefik (72 rules) | [stackguard.oriancy.com](https://stackguard.oriancy.com) |
+| `stackguard` | `0.3.0` | MCP configs (`mcp.json`), n8n workflows, Docker Compose, Caddy & Traefik (74 rules) | [stackguard.oriancy.com](https://stackguard.oriancy.com) |
 | `complyproof` | `1.0.0` | EU AI Act (Art. 50 / Digital Omnibus 2026), DORA ICT & CycloneDX 1.5 AI-BOM (55+ AI SDKs) | [complyproof.oriancy.com](https://complyproof.oriancy.com) |
 | `runnerproof` | `1.0.0` | GitHub Actions supply-chain security, IOC retro-scanner & SHA auto-pinner (32 rules) | [runnerproof.oriancy.com](https://runnerproof.oriancy.com) |
 | `leastproof` | `1.0.0` | AWS IAM JSON & Terraform (`*.tf`) least-privilege & escalation paths (36 rules) | [leastproof.oriancy.com](https://leastproof.oriancy.com) |
