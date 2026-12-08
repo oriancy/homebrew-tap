@@ -29,10 +29,10 @@ brew install \
 
 | Formula | Version | What It Audits (100% Local · 0-Upload) | Homepage |
 |---|---|---|---|
-| `stackguard` | `0.3.0` | MCP configs (`mcp.json`), n8n workflows, Docker Compose, Caddy & Traefik (74 rules) | [stackguard.oriancy.com](https://stackguard.oriancy.com) |
-| `complyproof` | `1.0.0` | EU AI Act (Art. 50 / Digital Omnibus 2026), DORA ICT & CycloneDX 1.5 AI-BOM (55+ AI SDKs) | [complyproof.oriancy.com](https://complyproof.oriancy.com) |
-| `runnerproof` | `1.0.0` | GitHub Actions supply-chain security, IOC retro-scanner & SHA auto-pinner (32 rules) | [runnerproof.oriancy.com](https://runnerproof.oriancy.com) |
-| `leastproof` | `1.0.0` | AWS IAM JSON & Terraform (`*.tf`) least-privilege & escalation paths (36 rules) | [leastproof.oriancy.com](https://leastproof.oriancy.com) |
+| `stackguard` | `0.3.1` | MCP configs (`mcp.json`), n8n workflows, Docker Compose, Caddy & Traefik (74 rules) | [stackguard.oriancy.com](https://stackguard.oriancy.com) |
+| `complyproof` | `1.1.0` | EU AI Act (Art. 50 / Digital Omnibus 2026), DORA ICT & CycloneDX 1.5 AI-BOM (55+ AI SDKs) | [complyproof.oriancy.com](https://complyproof.oriancy.com) |
+| `runnerproof` | `1.1.0` | GitHub Actions supply-chain security, IOC retro-scanner & SHA auto-pinner (32 rules) | [runnerproof.oriancy.com](https://runnerproof.oriancy.com) |
+| `leastproof` | `1.1.0` | AWS IAM JSON & Terraform (`*.tf`) least-privilege & escalation paths (36 rules) | [leastproof.oriancy.com](https://leastproof.oriancy.com) |
 
 Each formula installs both the short binary name (e.g. `stackguard`) and the `-cli` alias (e.g. `stackguard-cli`).
 
