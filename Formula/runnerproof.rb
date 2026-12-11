@@ -1,9 +1,9 @@
 class Runnerproof < Formula
   desc "Local GitHub Actions supply-chain auditor, IOC scanner & SHA auto-pinner"
   homepage "https://runnerproof.oriancy.com"
-  url "https://github.com/oriancy/runnerproof/archive/refs/tags/v1.1.0.tar.gz"
-  version "1.1.0"
-  sha256 "f4f1f5e3fd4f0972cf6ba0979b46917487b25f064fab59195644fe79aaef59d6"
+  url "https://registry.npmjs.org/runnerproof/-/runnerproof-1.1.1.tgz"
+  version "1.1.1"
+  sha256 "b64e8768a0c19b40389709de60d4bdf63c979e38b3f48fe9d2febae36cd536d4"
   license "MIT"
   head "https://github.com/oriancy/runnerproof.git", branch: "main"
 

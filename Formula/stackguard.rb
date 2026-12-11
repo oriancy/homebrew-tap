@@ -1,9 +1,9 @@
 class Stackguard < Formula
   desc "Local zero-telemetry security linter for MCP, n8n, Docker & Caddy/Traefik"
   homepage "https://stackguard.oriancy.com"
-  url "https://github.com/oriancy/stackguard/archive/refs/tags/v0.3.1.tar.gz"
-  version "0.3.1"
-  sha256 "3fa9f7df2bdb48438c89e8f24c47b3b305233deb38a892f6adceef8444b7caaf"
+  url "https://registry.npmjs.org/@oriancy/stackguard/-/stackguard-0.3.2.tgz"
+  version "0.3.2"
+  sha256 "059dc2a38bb438908683aeb5aec235f08611dbb38947fdca1087c890468be3d9"
   license "MIT"
   head "https://github.com/oriancy/stackguard.git", branch: "main"
 

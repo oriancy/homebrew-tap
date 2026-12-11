@@ -1,9 +1,9 @@
 class Leastproof < Formula
   desc "Local AWS IAM & Terraform least-privilege security auditor"
   homepage "https://leastproof.oriancy.com"
-  url "https://github.com/oriancy/leastproof/archive/refs/tags/v1.1.0.tar.gz"
-  version "1.1.0"
-  sha256 "7707543cff1640126ff35aa3382124f42cf13807b1389f6c190b684fbad48dcd"
+  url "https://registry.npmjs.org/leastproof/-/leastproof-1.1.1.tgz"
+  version "1.1.1"
+  sha256 "764e05b070d119399cf54bd274f2a23ad192457609a4e9c61b1301b41357e71f"
   license "MIT"
   head "https://github.com/oriancy/leastproof.git", branch: "main"
 

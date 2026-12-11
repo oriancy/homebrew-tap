@@ -1,9 +1,9 @@
 class Complyproof < Formula
   desc "Local EU AI Act, DORA & CycloneDX 1.5 AI-BOM compliance scanner"
   homepage "https://complyproof.oriancy.com"
-  url "https://github.com/oriancy/complyproof/archive/refs/tags/v1.1.0.tar.gz"
-  version "1.1.0"
-  sha256 "08b6a5ae0b0fd537116f09efd9462644eda4c0cdbaa3153a286f800f58f5bbba"
+  url "https://registry.npmjs.org/complyproof/-/complyproof-1.1.1.tgz"
+  version "1.1.1"
+  sha256 "acea9426b8e33ce19938b0db5627baaef041aa0d4a9fdb1ae6131711f31821af"
   license "MIT"
   head "https://github.com/oriancy/complyproof.git", branch: "main"
 
