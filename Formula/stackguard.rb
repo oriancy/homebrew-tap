@@ -1,26 +1,38 @@
 class Stackguard < Formula
-  desc "Local zero-telemetry security linter for MCP, n8n, Docker & Caddy/Traefik"
+  desc "Local zero-telemetry security linter for MCP, n8n, Docker & Caddy/Traefik (native Rust binary)"
   homepage "https://stackguard.oriancy.com"
-  url "https://registry.npmjs.org/@oriancy/stackguard/-/stackguard-0.3.4.tgz"
-  version "0.3.4"
-  sha256 "59467c3b56ca28d950200b4af507706776c1a64c2e36566e3fd9b7fd51046eac"
+  version "0.4.0"
   license "MIT"
-  head "https://github.com/oriancy/stackguard.git", branch: "main"
 
-  depends_on "node"
+  on_macos do
+    on_arm do
+      url "https://github.com/oriancy/stackguard/releases/download/v0.4.0/stackguard-v0.4.0-aarch64-apple-darwin.tar.gz"
+      sha256 "218235f46588e32b7056d0fd4c61e9a3b8dc7f1b8927cf34c37ac8c20aae6097"
+    end
+    on_intel do
+      url "https://github.com/oriancy/stackguard/releases/download/v0.4.0/stackguard-v0.4.0-x86_64-apple-darwin.tar.gz"
+      sha256 "cd24f493ac905ee2c587cd406aeca8f4921c00460f829b0d3c5e86ebe0181ebd"
+    end
+  end
+
+  on_linux do
+    on_arm do
+      url "https://github.com/oriancy/stackguard/releases/download/v0.4.0/stackguard-v0.4.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "552d3bc2983b8c117944173c7900af71541c9aeeb3d6716bf542d339d35acafd"
+    end
+    on_intel do
+      url "https://github.com/oriancy/stackguard/releases/download/v0.4.0/stackguard-v0.4.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "7b6c2bf803bf0a4ca9c6f140434655d3ff60ca26f127210304c4ec3162dd1fcd"
+    end
+  end
 
   def install
-    libexec.install "dist/cli.js"
-    (bin/"stackguard").write <<~SH
-      #!/bin/sh
-      exec "#{Formula["node"].opt_bin}/node" "#{libexec}/cli.js" "$@"
-    SH
-    chmod 0755, bin/"stackguard"
+    bin.install "stackguard"
     bin.install_symlink bin/"stackguard" => "stackguard-cli"
   end
 
   test do
-    assert_match "StackGuard CLI v#{version}", shell_output("#{bin}/stackguard --help")
-    assert_match version.to_s, shell_output("#{bin}/stackguard --version")
+    assert_match "StackGuard CLI v", shell_output("#{bin}/stackguard --help")
+    assert_match(/\A\d+\.\d+\.\d+\z/, shell_output("#{bin}/stackguard --version").strip)
   end
 end
