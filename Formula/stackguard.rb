@@ -3,7 +3,7 @@ class Stackguard < Formula
   homepage "https://stackguard.oriancy.com"
   url "https://registry.npmjs.org/@oriancy/stackguard/-/stackguard-0.3.4.tgz"
   version "0.3.4"
-  sha256 ""
+  sha256 "59467c3b56ca28d950200b4af507706776c1a64c2e36566e3fd9b7fd51046eac"
   license "MIT"
   head "https://github.com/oriancy/stackguard.git", branch: "main"
 
