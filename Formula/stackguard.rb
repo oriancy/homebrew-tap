@@ -1,28 +1,28 @@
 class Stackguard < Formula
   desc "Local zero-telemetry security linter for MCP, n8n, Docker & Caddy/Traefik (native Rust binary)"
   homepage "https://stackguard.oriancy.com"
-  version "0.4.3"
+  version "0.4.4"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/oriancy/stackguard/releases/download/v0.4.3/stackguard-v0.4.3-aarch64-apple-darwin.tar.gz"
-      sha256 "27551da363cf4831683a2c2166cc8854a8e822534f30d606db4c134ca087b8f8"
+      url "https://github.com/oriancy/stackguard/releases/download/v0.4.4/stackguard-v0.4.4-aarch64-apple-darwin.tar.gz"
+      sha256 "c56df9012a9bebe483ba327272a88145327219e748d283e7af789c6ef2795304"
     end
     on_intel do
-      url "https://github.com/oriancy/stackguard/releases/download/v0.4.3/stackguard-v0.4.3-x86_64-apple-darwin.tar.gz"
-      sha256 "5df06b81595570f8be00400f1545c754ee1950109b6356372421f1cd3697e65c"
+      url "https://github.com/oriancy/stackguard/releases/download/v0.4.4/stackguard-v0.4.4-x86_64-apple-darwin.tar.gz"
+      sha256 "a3e12887328a24fadd91e7023ea9b7acc444296eaf8a885fe5aeab2b2dcbd50c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/oriancy/stackguard/releases/download/v0.4.3/stackguard-v0.4.3-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "d976b6306f3a5f4d9be2c88bf0d050c1877641968794e48bce077395bf010e89"
+      url "https://github.com/oriancy/stackguard/releases/download/v0.4.4/stackguard-v0.4.4-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "c8a69da5a02928cfdb1b37766e787f8d932aa42757056124b81142784e697e9e"
     end
     on_intel do
-      url "https://github.com/oriancy/stackguard/releases/download/v0.4.3/stackguard-v0.4.3-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "150507b7c5ae74b622b4c54819f53c1d7e6ea4e67524dbdc3cffe333d2a5f09e"
+      url "https://github.com/oriancy/stackguard/releases/download/v0.4.4/stackguard-v0.4.4-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "0f0e3a615dcd5b01da8ef0ae80e2b1d6acf2544192094958f0dc91fcfc9165f2"
     end
   end
 
